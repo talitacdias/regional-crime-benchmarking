@@ -166,7 +166,9 @@ Example: **Ribeirão Fundo (RPC-04, Very high, 89/100k)** borders **Rio Alegre (
 
 `docs/index.html` is a single file with no dependencies. You can switch layers (both class windows, clusters, performance gap, LISA hot spots), hover over a municipality for its indicators, and click a municipality that needs attention to see its benchmark peer and a side-by-side comparison of police operations.
 
-**To publish it:** push the repository to GitHub, then go to **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/docs` → Save**. After a minute or two the map is live at `https://YOUR-USERNAME.github.io/regional-crime-benchmarking/`. Replace `YOUR-USERNAME` in the links at the top of this README (map and tests badge) with your GitHub user name.
+**Live interactive map:** [Explore the Regional Crime Benchmarking dashboard](https://talitacdias.github.io/regional-crime-benchmarking/).
+
+The interactive map is hosted on GitHub Pages and is publicly accessible. No installation or Python environment is required.
 
 ## Repository structure
 
