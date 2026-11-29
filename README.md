@@ -7,9 +7,9 @@
 **Data:** 100% simulated. The state, its municipalities, the people and every number are fictional.  
 **Beyond crime:** the same pipeline benchmarks stores, branches, clinics or sales territories against comparable neighbours ([see how](#beyond-crime-where-this-method-creates-value)).
 
-🗺️ **[Open the interactive map](https://YOUR-USERNAME.github.io/regional-crime-benchmarking/)** · 📓 **[Walkthrough notebook](notebooks/walkthrough.ipynb)** · 📄 **[Full analysis report](REPORT.md)** ([PDF](reports/Report_Regional_Crime_Serra_Clara.pdf))
+🗺️ **[Open the interactive map](https://talitacdias.github.io/regional-crime-benchmarking/)** · 📓 **[Walkthrough notebook](notebooks/walkthrough.ipynb)** · 📄 **[Full analysis report](REPORT.md)** ([PDF](reports/Report_Regional_Crime_Serra_Clara.pdf))
 
-[![tests](https://github.com/YOUR-USERNAME/regional-crime-benchmarking/actions/workflows/tests.yml/badge.svg)](https://github.com/YOUR-USERNAME/regional-crime-benchmarking/actions/workflows/tests.yml)
+[![tests](https://github.com/talitacdias/regional-crime-benchmarking/actions/workflows/tests.yml/badge.svg)](https://github.com/talitacdias/regional-crime-benchmarking/actions/workflows/tests.yml)
 
 ![Overview](outputs/figures/01_overview_triptych.png)
 
