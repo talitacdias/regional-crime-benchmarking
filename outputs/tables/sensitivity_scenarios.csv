@@ -1,0 +1,176 @@
+family,scenario,k,max_distance,max_pop_ratio,pairs,lever,peer_ahead_pct,focal_ahead_pct,p_value_fdr,supports
+k,k=3,3,1.6,4.0,47,officers_per_100k,63.8,36.2,0.0367,True
+k,k=3,3,1.6,4.0,47,cctv_per_10k,63.8,36.2,0.0416,True
+k,k=3,3,1.6,4.0,47,clearance_rate_pct,63.8,36.2,0.0367,True
+k,k=3,3,1.6,4.0,47,response_time_min,59.6,38.3,0.0367,True
+k,k=3,3,1.6,4.0,47,patrol_hours_per_1k,48.9,48.9,0.751,False
+k,k=3,3,1.6,4.0,47,youth_prevention_program,38.3,12.8,0.0367,True
+k,k=3,3,1.6,4.0,47,community_policing,36.2,6.4,0.018,True
+k,k=4,4,1.6,4.0,62,response_time_min,69.4,30.6,0.00158,True
+k,k=4,4,1.6,4.0,62,cctv_per_10k,62.9,37.1,0.062,False
+k,k=4,4,1.6,4.0,62,clearance_rate_pct,61.3,38.7,0.123,False
+k,k=4,4,1.6,4.0,62,officers_per_100k,56.5,43.5,0.192,False
+k,k=4,4,1.6,4.0,62,patrol_hours_per_1k,53.2,45.2,0.135,False
+k,k=4,4,1.6,4.0,62,youth_prevention_program,37.1,11.3,0.0183,True
+k,k=4,4,1.6,4.0,62,community_policing,24.2,6.5,0.0448,True
+k,k=5,5,1.6,4.0,56,cctv_per_10k,69.6,30.4,0.011,True
+k,k=5,5,1.6,4.0,56,response_time_min,62.5,35.7,0.0201,True
+k,k=5,5,1.6,4.0,56,clearance_rate_pct,60.7,39.3,0.0449,True
+k,k=5,5,1.6,4.0,56,patrol_hours_per_1k,58.9,39.3,0.122,False
+k,k=5,5,1.6,4.0,56,officers_per_100k,57.1,42.9,0.189,False
+k,k=5,5,1.6,4.0,56,community_policing,30.4,5.4,0.011,True
+k,k=5,5,1.6,4.0,56,youth_prevention_program,30.4,12.5,0.0895,False
+k,k=6,6,1.6,4.0,86,cctv_per_10k,64.0,36.0,0.0295,True
+k,k=6,6,1.6,4.0,86,clearance_rate_pct,60.5,39.5,0.0123,True
+k,k=6,6,1.6,4.0,86,response_time_min,59.3,39.5,0.0123,True
+k,k=6,6,1.6,4.0,86,patrol_hours_per_1k,54.7,43.0,0.411,False
+k,k=6,6,1.6,4.0,86,officers_per_100k,52.3,47.7,0.737,False
+k,k=6,6,1.6,4.0,86,youth_prevention_program,26.7,16.3,0.263,False
+k,k=6,6,1.6,4.0,86,community_policing,22.1,3.5,0.00599,True
+k,k=7,7,1.6,4.0,79,cctv_per_10k,65.8,34.2,0.031,True
+k,k=7,7,1.6,4.0,79,response_time_min,58.2,40.5,0.0414,True
+k,k=7,7,1.6,4.0,79,patrol_hours_per_1k,58.2,39.2,0.222,False
+k,k=7,7,1.6,4.0,79,clearance_rate_pct,58.2,41.8,0.146,False
+k,k=7,7,1.6,4.0,79,officers_per_100k,49.4,50.6,0.73,False
+k,k=7,7,1.6,4.0,79,community_policing,26.6,3.8,0.00194,True
+k,k=7,7,1.6,4.0,79,youth_prevention_program,25.3,16.5,0.346,False
+matching,d≤1.0 · pop×2,5,1.0,2.0,20,response_time_min,80.0,20.0,0.032,True
+matching,d≤1.0 · pop×2,5,1.0,2.0,20,cctv_per_10k,75.0,25.0,0.032,True
+matching,d≤1.0 · pop×2,5,1.0,2.0,20,patrol_hours_per_1k,70.0,25.0,0.032,True
+matching,d≤1.0 · pop×2,5,1.0,2.0,20,officers_per_100k,60.0,40.0,0.176,False
+matching,d≤1.0 · pop×2,5,1.0,2.0,20,clearance_rate_pct,55.0,45.0,0.332,False
+matching,d≤1.0 · pop×2,5,1.0,2.0,20,community_policing,45.0,10.0,0.115,False
+matching,d≤1.0 · pop×2,5,1.0,2.0,20,youth_prevention_program,30.0,10.0,0.332,False
+matching,d≤1.0 · pop×4,5,1.0,4.0,20,response_time_min,80.0,20.0,0.032,True
+matching,d≤1.0 · pop×4,5,1.0,4.0,20,cctv_per_10k,75.0,25.0,0.032,True
+matching,d≤1.0 · pop×4,5,1.0,4.0,20,patrol_hours_per_1k,70.0,25.0,0.032,True
+matching,d≤1.0 · pop×4,5,1.0,4.0,20,officers_per_100k,60.0,40.0,0.176,False
+matching,d≤1.0 · pop×4,5,1.0,4.0,20,clearance_rate_pct,55.0,45.0,0.332,False
+matching,d≤1.0 · pop×4,5,1.0,4.0,20,community_policing,45.0,10.0,0.115,False
+matching,d≤1.0 · pop×4,5,1.0,4.0,20,youth_prevention_program,30.0,10.0,0.332,False
+matching,d≤1.0 · pop×8,5,1.0,8.0,20,response_time_min,80.0,20.0,0.032,True
+matching,d≤1.0 · pop×8,5,1.0,8.0,20,cctv_per_10k,75.0,25.0,0.032,True
+matching,d≤1.0 · pop×8,5,1.0,8.0,20,patrol_hours_per_1k,70.0,25.0,0.032,True
+matching,d≤1.0 · pop×8,5,1.0,8.0,20,officers_per_100k,60.0,40.0,0.176,False
+matching,d≤1.0 · pop×8,5,1.0,8.0,20,clearance_rate_pct,55.0,45.0,0.332,False
+matching,d≤1.0 · pop×8,5,1.0,8.0,20,community_policing,45.0,10.0,0.115,False
+matching,d≤1.0 · pop×8,5,1.0,8.0,20,youth_prevention_program,30.0,10.0,0.332,False
+matching,d≤1.3 · pop×2,5,1.3,2.0,40,cctv_per_10k,80.0,20.0,0.00161,True
+matching,d≤1.3 · pop×2,5,1.3,2.0,40,response_time_min,67.5,32.5,0.0145,True
+matching,d≤1.3 · pop×2,5,1.3,2.0,40,patrol_hours_per_1k,62.5,35.0,0.0432,True
+matching,d≤1.3 · pop×2,5,1.3,2.0,40,officers_per_100k,60.0,40.0,0.0738,False
+matching,d≤1.3 · pop×2,5,1.3,2.0,40,clearance_rate_pct,57.5,42.5,0.0738,False
+matching,d≤1.3 · pop×2,5,1.3,2.0,40,community_policing,37.5,5.0,0.00822,True
+matching,d≤1.3 · pop×2,5,1.3,2.0,40,youth_prevention_program,35.0,10.0,0.0432,True
+matching,d≤1.3 · pop×4,5,1.3,4.0,43,cctv_per_10k,81.4,18.6,0.000743,True
+matching,d≤1.3 · pop×4,5,1.3,4.0,43,response_time_min,65.1,34.9,0.0454,True
+matching,d≤1.3 · pop×4,5,1.3,4.0,43,patrol_hours_per_1k,60.5,37.2,0.059,False
+matching,d≤1.3 · pop×4,5,1.3,4.0,43,clearance_rate_pct,58.1,41.9,0.0614,False
+matching,d≤1.3 · pop×4,5,1.3,4.0,43,officers_per_100k,55.8,44.2,0.165,False
+matching,d≤1.3 · pop×4,5,1.3,4.0,43,community_policing,37.2,7.0,0.0155,True
+matching,d≤1.3 · pop×4,5,1.3,4.0,43,youth_prevention_program,32.6,9.3,0.054,False
+matching,d≤1.3 · pop×8,5,1.3,8.0,43,cctv_per_10k,81.4,18.6,0.000743,True
+matching,d≤1.3 · pop×8,5,1.3,8.0,43,response_time_min,65.1,34.9,0.0454,True
+matching,d≤1.3 · pop×8,5,1.3,8.0,43,patrol_hours_per_1k,60.5,37.2,0.059,False
+matching,d≤1.3 · pop×8,5,1.3,8.0,43,clearance_rate_pct,58.1,41.9,0.0614,False
+matching,d≤1.3 · pop×8,5,1.3,8.0,43,officers_per_100k,55.8,44.2,0.165,False
+matching,d≤1.3 · pop×8,5,1.3,8.0,43,community_policing,37.2,7.0,0.0155,True
+matching,d≤1.3 · pop×8,5,1.3,8.0,43,youth_prevention_program,32.6,9.3,0.054,False
+matching,d≤1.6 · pop×2,5,1.6,2.0,49,response_time_min,69.4,28.6,0.00169,True
+matching,d≤1.6 · pop×2,5,1.6,2.0,49,cctv_per_10k,69.4,30.6,0.0104,True
+matching,d≤1.6 · pop×2,5,1.6,2.0,49,patrol_hours_per_1k,63.3,34.7,0.0312,True
+matching,d≤1.6 · pop×2,5,1.6,2.0,49,clearance_rate_pct,61.2,38.8,0.0432,True
+matching,d≤1.6 · pop×2,5,1.6,2.0,49,officers_per_100k,59.2,40.8,0.133,False
+matching,d≤1.6 · pop×2,5,1.6,2.0,49,community_policing,30.6,6.1,0.0176,True
+matching,d≤1.6 · pop×2,5,1.6,2.0,49,youth_prevention_program,30.6,12.2,0.0914,False
+matching,d≤1.6 · pop×4,5,1.6,4.0,56,cctv_per_10k,69.6,30.4,0.011,True
+matching,d≤1.6 · pop×4,5,1.6,4.0,56,response_time_min,62.5,35.7,0.0201,True
+matching,d≤1.6 · pop×4,5,1.6,4.0,56,clearance_rate_pct,60.7,39.3,0.0449,True
+matching,d≤1.6 · pop×4,5,1.6,4.0,56,patrol_hours_per_1k,58.9,39.3,0.122,False
+matching,d≤1.6 · pop×4,5,1.6,4.0,56,officers_per_100k,57.1,42.9,0.189,False
+matching,d≤1.6 · pop×4,5,1.6,4.0,56,community_policing,30.4,5.4,0.011,True
+matching,d≤1.6 · pop×4,5,1.6,4.0,56,youth_prevention_program,30.4,12.5,0.0895,False
+matching,d≤1.6 · pop×8,5,1.6,8.0,56,cctv_per_10k,69.6,30.4,0.011,True
+matching,d≤1.6 · pop×8,5,1.6,8.0,56,response_time_min,62.5,35.7,0.0201,True
+matching,d≤1.6 · pop×8,5,1.6,8.0,56,clearance_rate_pct,60.7,39.3,0.0449,True
+matching,d≤1.6 · pop×8,5,1.6,8.0,56,patrol_hours_per_1k,58.9,39.3,0.122,False
+matching,d≤1.6 · pop×8,5,1.6,8.0,56,officers_per_100k,57.1,42.9,0.189,False
+matching,d≤1.6 · pop×8,5,1.6,8.0,56,community_policing,30.4,5.4,0.011,True
+matching,d≤1.6 · pop×8,5,1.6,8.0,56,youth_prevention_program,30.4,12.5,0.0895,False
+matching,d≤2.0 · pop×2,5,2.0,2.0,57,cctv_per_10k,71.9,28.1,0.00364,True
+matching,d≤2.0 · pop×2,5,2.0,2.0,57,response_time_min,64.9,33.3,0.00364,True
+matching,d≤2.0 · pop×2,5,2.0,2.0,57,clearance_rate_pct,63.2,36.8,0.0133,True
+matching,d≤2.0 · pop×2,5,2.0,2.0,57,officers_per_100k,59.6,38.6,0.0658,False
+matching,d≤2.0 · pop×2,5,2.0,2.0,57,patrol_hours_per_1k,56.1,42.1,0.107,False
+matching,d≤2.0 · pop×2,5,2.0,2.0,57,community_policing,29.8,5.3,0.00601,True
+matching,d≤2.0 · pop×2,5,2.0,2.0,57,youth_prevention_program,24.6,12.3,0.189,False
+matching,d≤2.0 · pop×4,5,2.0,4.0,66,cctv_per_10k,69.7,30.3,0.00993,True
+matching,d≤2.0 · pop×4,5,2.0,4.0,66,response_time_min,62.1,36.4,0.0496,True
+matching,d≤2.0 · pop×4,5,2.0,4.0,66,clearance_rate_pct,60.6,39.4,0.015,True
+matching,d≤2.0 · pop×4,5,2.0,4.0,66,officers_per_100k,57.6,42.4,0.0975,False
+matching,d≤2.0 · pop×4,5,2.0,4.0,66,patrol_hours_per_1k,51.5,47.0,0.69,False
+matching,d≤2.0 · pop×4,5,2.0,4.0,66,community_policing,27.3,6.1,0.015,True
+matching,d≤2.0 · pop×4,5,2.0,4.0,66,youth_prevention_program,27.3,16.7,0.309,False
+matching,d≤2.0 · pop×8,5,2.0,8.0,68,cctv_per_10k,69.1,30.9,0.012,True
+matching,d≤2.0 · pop×8,5,2.0,8.0,68,response_time_min,61.8,36.8,0.0661,False
+matching,d≤2.0 · pop×8,5,2.0,8.0,68,clearance_rate_pct,60.3,39.7,0.0161,True
+matching,d≤2.0 · pop×8,5,2.0,8.0,68,officers_per_100k,58.8,41.2,0.0678,False
+matching,d≤2.0 · pop×8,5,2.0,8.0,68,patrol_hours_per_1k,50.0,48.5,0.908,False
+matching,d≤2.0 · pop×8,5,2.0,8.0,68,community_policing,26.5,5.9,0.0152,True
+matching,d≤2.0 · pop×8,5,2.0,8.0,68,youth_prevention_program,26.5,16.2,0.309,False
+matching,d≤2.5 · pop×2,5,2.5,2.0,63,cctv_per_10k,69.8,30.2,0.00284,True
+matching,d≤2.5 · pop×2,5,2.5,2.0,63,clearance_rate_pct,63.5,36.5,0.0105,True
+matching,d≤2.5 · pop×2,5,2.5,2.0,63,response_time_min,63.5,34.9,0.0105,True
+matching,d≤2.5 · pop×2,5,2.5,2.0,63,officers_per_100k,57.1,41.3,0.119,False
+matching,d≤2.5 · pop×2,5,2.5,2.0,63,patrol_hours_per_1k,54.0,44.4,0.169,False
+matching,d≤2.5 · pop×2,5,2.5,2.0,63,community_policing,28.6,6.3,0.0105,True
+matching,d≤2.5 · pop×2,5,2.5,2.0,63,youth_prevention_program,27.0,14.3,0.169,False
+matching,d≤2.5 · pop×4,5,2.5,4.0,69,cctv_per_10k,68.1,31.9,0.00575,True
+matching,d≤2.5 · pop×4,5,2.5,4.0,69,response_time_min,59.4,39.1,0.123,False
+matching,d≤2.5 · pop×4,5,2.5,4.0,69,clearance_rate_pct,56.5,43.5,0.0448,True
+matching,d≤2.5 · pop×4,5,2.5,4.0,69,officers_per_100k,53.6,46.4,0.418,False
+matching,d≤2.5 · pop×4,5,2.5,4.0,69,patrol_hours_per_1k,47.8,50.7,0.838,False
+matching,d≤2.5 · pop×4,5,2.5,4.0,69,youth_prevention_program,30.4,18.8,0.321,False
+matching,d≤2.5 · pop×4,5,2.5,4.0,69,community_policing,21.7,5.8,0.0448,True
+matching,d≤2.5 · pop×8,5,2.5,8.0,71,cctv_per_10k,66.2,33.8,0.0292,True
+matching,d≤2.5 · pop×8,5,2.5,8.0,71,response_time_min,60.6,38.0,0.145,False
+matching,d≤2.5 · pop×8,5,2.5,8.0,71,officers_per_100k,56.3,43.7,0.195,False
+matching,d≤2.5 · pop×8,5,2.5,8.0,71,clearance_rate_pct,54.9,45.1,0.0634,False
+matching,d≤2.5 · pop×8,5,2.5,8.0,71,patrol_hours_per_1k,46.5,52.1,0.633,False
+matching,d≤2.5 · pop×8,5,2.5,8.0,71,youth_prevention_program,29.6,18.3,0.268,False
+matching,d≤2.5 · pop×8,5,2.5,8.0,71,community_policing,22.5,5.6,0.0414,True
+one_to_one,1:1 · k=3,3,1.6,4.0,36,response_time_min,72.2,27.8,0.0141,True
+one_to_one,1:1 · k=3,3,1.6,4.0,36,cctv_per_10k,72.2,27.8,0.0141,True
+one_to_one,1:1 · k=3,3,1.6,4.0,36,officers_per_100k,69.4,30.6,0.0153,True
+one_to_one,1:1 · k=3,3,1.6,4.0,36,clearance_rate_pct,69.4,30.6,0.0478,True
+one_to_one,1:1 · k=3,3,1.6,4.0,36,patrol_hours_per_1k,47.2,50.0,0.612,False
+one_to_one,1:1 · k=3,3,1.6,4.0,36,community_policing,36.1,11.1,0.0572,False
+one_to_one,1:1 · k=3,3,1.6,4.0,36,youth_prevention_program,36.1,11.1,0.0572,False
+one_to_one,1:1 · k=4,4,1.6,4.0,60,clearance_rate_pct,66.7,33.3,0.0332,True
+one_to_one,1:1 · k=4,4,1.6,4.0,60,response_time_min,61.7,38.3,0.0255,True
+one_to_one,1:1 · k=4,4,1.6,4.0,60,cctv_per_10k,60.0,40.0,0.0772,False
+one_to_one,1:1 · k=4,4,1.6,4.0,60,officers_per_100k,58.3,41.7,0.174,False
+one_to_one,1:1 · k=4,4,1.6,4.0,60,patrol_hours_per_1k,51.7,48.3,0.177,False
+one_to_one,1:1 · k=4,4,1.6,4.0,60,youth_prevention_program,35.0,11.7,0.0332,True
+one_to_one,1:1 · k=4,4,1.6,4.0,60,community_policing,25.0,6.7,0.0336,True
+one_to_one,1:1 · k=5,5,1.6,4.0,52,cctv_per_10k,73.1,26.9,0.00454,True
+one_to_one,1:1 · k=5,5,1.6,4.0,52,clearance_rate_pct,67.3,32.7,0.00601,True
+one_to_one,1:1 · k=5,5,1.6,4.0,52,response_time_min,65.4,34.6,0.00601,True
+one_to_one,1:1 · k=5,5,1.6,4.0,52,officers_per_100k,63.5,36.5,0.0858,False
+one_to_one,1:1 · k=5,5,1.6,4.0,52,patrol_hours_per_1k,53.8,44.2,0.269,False
+one_to_one,1:1 · k=5,5,1.6,4.0,52,youth_prevention_program,32.7,11.5,0.0486,True
+one_to_one,1:1 · k=5,5,1.6,4.0,52,community_policing,28.8,7.7,0.0336,True
+one_to_one,1:1 · k=6,6,1.6,4.0,80,cctv_per_10k,68.8,31.2,0.00767,True
+one_to_one,1:1 · k=6,6,1.6,4.0,80,response_time_min,63.7,36.2,0.005,True
+one_to_one,1:1 · k=6,6,1.6,4.0,80,clearance_rate_pct,62.5,37.5,0.00767,True
+one_to_one,1:1 · k=6,6,1.6,4.0,80,officers_per_100k,55.0,45.0,0.416,False
+one_to_one,1:1 · k=6,6,1.6,4.0,80,patrol_hours_per_1k,52.5,45.0,0.252,False
+one_to_one,1:1 · k=6,6,1.6,4.0,80,youth_prevention_program,30.0,15.0,0.0913,False
+one_to_one,1:1 · k=6,6,1.6,4.0,80,community_policing,22.5,5.0,0.00767,True
+one_to_one,1:1 · k=7,7,1.6,4.0,76,cctv_per_10k,68.4,31.6,0.00576,True
+one_to_one,1:1 · k=7,7,1.6,4.0,76,clearance_rate_pct,59.2,40.8,0.077,False
+one_to_one,1:1 · k=7,7,1.6,4.0,76,response_time_min,57.9,42.1,0.0527,False
+one_to_one,1:1 · k=7,7,1.6,4.0,76,patrol_hours_per_1k,53.9,44.7,0.254,False
+one_to_one,1:1 · k=7,7,1.6,4.0,76,officers_per_100k,50.0,50.0,0.965,False
+one_to_one,1:1 · k=7,7,1.6,4.0,76,youth_prevention_program,28.9,14.5,0.112,False
+one_to_one,1:1 · k=7,7,1.6,4.0,76,community_policing,22.4,5.3,0.0252,True

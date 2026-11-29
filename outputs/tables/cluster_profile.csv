@@ -1,0 +1,6 @@
+cluster,municipalities,population_M,mean_rate_long,rate_2024,median_growth_long_pct,median_growth_short_pct,median_annual_trend_pct,share_of_state_lvc_pct,benchmark_target
+"1 · Very high, rising",33,2.28,84.5,89.73,6.15,-4.26,5.95,44.25,True
+"2 · Medium, rising",40,1.91,35.5,45.2,51.64,28.41,12.75,20.55,True
+"3 · Medium, falling",34,1.68,32.62,27.08,-30.95,-2.76,-7.75,10.62,False
+"4 · Low, stable",35,4.32,14.4,14.59,26.58,-0.76,3.83,19.58,False
+"5 · Low, falling",38,2.6,12.0,7.25,-53.07,-18.3,-18.96,5.0,False

@@ -1,0 +1,8 @@
+lever,scenarios,supported_pct,median_peer_ahead_pct,min_pairs,max_pairs,robust
+cctv_per_10k,25,92.0,69.6,20,86,True
+community_policing,25,84.0,29.8,20,86,True
+response_time_min,25,84.0,63.5,20,86,True
+clearance_rate_pct,25,60.0,60.6,20,86,False
+patrol_hours_per_1k,25,20.0,54.7,20,86,False
+youth_prevention_program,25,20.0,30.4,20,86,False
+officers_per_100k,25,8.0,57.1,20,86,False

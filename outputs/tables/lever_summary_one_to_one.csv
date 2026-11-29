@@ -1,0 +1,8 @@
+lever,peer_vs_focal (median or share),pairs_where_peer_better_pct,pairs_where_peer_worse_pct,p_value,p_value_fdr
+cctv_per_10k,1.5 vs 1.0,73.1,26.9,0.000648,0.00454
+clearance_rate_pct,35.5 vs 29.3,67.3,32.7,0.00235,0.00601
+response_time_min,16.1 vs 19.7,65.4,34.6,0.00257,0.00601
+officers_per_100k,268.0 vs 247.5,63.5,36.5,0.0735,0.0858
+patrol_hours_per_1k,35.8 vs 33.5,53.8,44.2,0.269,0.269
+youth_prevention_program,40% vs 19%,32.7,11.5,0.0347,0.0486
+community_policing,37% vs 15%,28.8,7.7,0.0192,0.0336

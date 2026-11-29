@@ -1,0 +1,86 @@
+{
+  "reference": {
+    "mean_T_long": 34.87641197407313,
+    "mean_T_short": 35.85428230272069,
+    "long_window": "2021-2024",
+    "short_window": "2023-2024"
+  },
+  "clustering": {
+    "ari_vs_two_feature_variant": 0.8890424733891895,
+    "k": 5,
+    "silhouette_k": 0.38447285127632064,
+    "ari_kmeans_vs_hc_average": 0.631703652826539,
+    "ari_kmeans_vs_hc_ward": 0.6010288175257789
+  },
+  "context_model": {
+    "r2_log_random_cv": 0.5846579273612136,
+    "r2_log_spatial_cv_by_command": 0.4633683170361642,
+    "coefficients": {
+      "hdi": 0.174,
+      "unemployment_pct": 0.128,
+      "youth_share_pct": 0.162,
+      "urbanization_pct": -0.005,
+      "gini": 8.497,
+      "log_population": 0.217
+    }
+  },
+  "pair_dependence": {
+    "pairs": 56,
+    "distinct_peers": 39,
+    "max_peer_reuse": 4,
+    "peers_used_more_than_once": 11,
+    "municipalities_in_both_roles": 6,
+    "first_order_pairs": 35,
+    "second_order_pairs": 21
+  },
+  "pair_dependence_one_to_one": {
+    "pairs": 52,
+    "distinct_peers": 52,
+    "max_peer_reuse": 1,
+    "peers_used_more_than_once": 0,
+    "municipalities_in_both_roles": 7,
+    "first_order_pairs": 26,
+    "second_order_pairs": 26
+  },
+  "peer_pairs": 56,
+  "focal_candidates": 73,
+  "global_moran": {
+    "moran_I": 0.6719851648038835,
+    "expected_I": -0.00558659217877095,
+    "p_value": 0.001,
+    "z_score": 14.153947146575259
+  },
+  "lisa_counts": {
+    "Not significant": 95,
+    "Low-Low": 45,
+    "High-High": 39,
+    "High-Low": 1,
+    "Low-High": 0
+  },
+  "lisa_counts_fdr": {
+    "Not significant": 120,
+    "Low-Low": 33,
+    "High-High": 27,
+    "High-Low": 0,
+    "Low-High": 0
+  },
+  "robust_levers": [
+    "cctv_per_10k",
+    "community_policing",
+    "response_time_min"
+  ],
+  "class_counts_long": {
+    "Below mean · falling": 52,
+    "Above mean · rising": 39,
+    "Below mean · rising": 37,
+    "Above mean · falling": 27,
+    "Low event count": 25
+  },
+  "class_counts_short": {
+    "Below mean · falling": 49,
+    "Below mean · rising": 37,
+    "Above mean · falling": 35,
+    "Above mean · rising": 31,
+    "Low event count": 28
+  }
+}
